@@ -379,9 +379,6 @@ const restaurants: Restaurant[] = [
     photoUrls: [
       "/restaurants/dive-bar-restaurant/dive-bar-restaurant-1.jpg",
       "/restaurants/dive-bar-restaurant/dive-bar-restaurant-2.jpg",
-      "https://divebarrestaurant.com/wp-content/uploads/2018/10/slider.png",
-      "https://divebarrestaurant.com/wp-content/uploads/2018/10/The-Jupiter-Yacht-Club.png",
-      "https://divebarrestaurant.com/wp-content/uploads/2018/10/img1.png",
     ],
     featured: false,
     dietaryOptions: ["Gluten-Sensitive Options"],
