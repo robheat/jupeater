@@ -377,6 +377,8 @@ const restaurants: Restaurant[] = [
     website: "https://divebarrestaurant.com",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Dive+Bar+Restaurant%2C+318+S+US+Highway+1%2C+Jupiter%2C+FL+33477",
     photoUrls: [
+      "/restaurants/dive-bar-restaurant/dive-bar-restaurant-1.jpg",
+      "/restaurants/dive-bar-restaurant/dive-bar-restaurant-2.jpg",
       "https://divebarrestaurant.com/wp-content/uploads/2018/10/slider.png",
       "https://divebarrestaurant.com/wp-content/uploads/2018/10/The-Jupiter-Yacht-Club.png",
       "https://divebarrestaurant.com/wp-content/uploads/2018/10/img1.png",
