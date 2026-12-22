@@ -513,7 +513,12 @@ const restaurants: Restaurant[] = [
     phone: "(561) 781-3772",
     website: "https://casatequilamexican.com/home-jupiter/",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Casa+Tequila%2C+4177+W+Indiantown+Rd%2C+Jupiter%2C+FL+33478",
-    photoUrls: [],
+    photoUrls: [
+      "/restaurants/casa-tequila/casa-tequila-1.jpg",
+      "/restaurants/casa-tequila/casa-tequila-2.jpg",
+      "/restaurants/casa-tequila/casa-tequila-3.jpg",
+      "/restaurants/casa-tequila/casa-tequila-4.jpg",
+    ],
     featured: false,
     dietaryOptions: ["Gluten-Sensitive Options", "Vegetarian Options"],
     lastVerified: "2026-08-02",
