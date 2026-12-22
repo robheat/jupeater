@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 
 import { RestaurantMapLoader } from "@/components/restaurant-map-loader";
@@ -40,26 +41,33 @@ export default function MapPage() {
 
         <section className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {restaurants.map((restaurant) => (
-            <a
-              key={restaurant.slug}
-              href={restaurant.mapUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="glass-card rounded-2xl p-4 transition hover:-translate-y-0.5"
-            >
+            <div key={restaurant.slug} className="glass-card rounded-2xl p-4">
               <div className="flex items-start gap-3">
                 <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[var(--teal-900)] text-sm font-bold text-white">
                   {restaurant.markerNumber}
                 </span>
                 <div>
-                  <p className="display-title text-2xl text-teal-900">{restaurant.name}</p>
+                  <Link
+                    href={`/restaurants/${restaurant.slug}`}
+                    className="display-title text-2xl text-teal-900 underline-offset-4 hover:underline"
+                  >
+                    {restaurant.name}
+                  </Link>
                   <p className="mt-1 text-xs uppercase tracking-[0.18em] text-teal-700">
                     {restaurant.neighborhood}
                   </p>
                 </div>
               </div>
               <p className="mt-1 text-sm text-slate-700">{restaurant.address}</p>
-            </a>
+              <a
+                href={restaurant.mapUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-2 inline-flex text-sm font-semibold text-teal-900 underline-offset-4 hover:underline"
+              >
+                Directions
+              </a>
+            </div>
           ))}
         </section>
       </main>

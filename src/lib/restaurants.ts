@@ -1435,9 +1435,12 @@ export function getNeighborhoodOptions(): string[] {
   return Array.from(neighborhoods).sort();
 }
 
-export function getRelatedRestaurants(restaurant: Restaurant, limit = 3): Restaurant[] {
-  const scored = restaurants
-    .filter((r) => r.slug !== restaurant.slug)
+export function getRelatedRestaurants(restaurant: Restaurant, limit = 6): Restaurant[] {
+  const start = restaurants.findIndex((r) => r.slug === restaurant.slug);
+
+  // Ties go to whichever listings come next after this one, wrapping around. Plain array order
+  // would send every tie to the earliest entries and leave newer listings with no links.
+  const scored = [...restaurants.slice(start + 1), ...restaurants.slice(0, Math.max(start, 0))]
     .map((r) => {
       const sharedCuisines = r.cuisines.filter((c) => restaurant.cuisines.includes(c)).length;
       const sameNeighborhood = r.neighborhood === restaurant.neighborhood ? 10 : 0;

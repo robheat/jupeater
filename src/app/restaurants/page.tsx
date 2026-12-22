@@ -1,9 +1,11 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 
+import { CategoryLinks } from "@/components/category-links";
 import { RestaurantCard } from "@/components/restaurant-card";
 import { SiteHeader } from "@/components/site-header";
 import { filterRestaurants } from "@/lib/filters";
+import { getRestaurantCategories } from "@/lib/restaurant-categories";
 import {
   getCuisineOptions,
   getNeighborhoodOptions,
@@ -132,6 +134,13 @@ export default async function RestaurantsPage({ searchParams }: RestaurantsPageP
               Reset filters
             </Link>
           </div>
+        </section>
+
+        <section className="mt-8">
+          <h2 className="mb-4 text-sm font-semibold uppercase tracking-[0.18em] text-teal-700">
+            Popular restaurant lists
+          </h2>
+          <CategoryLinks categories={getRestaurantCategories()} />
         </section>
 
         <section className="mt-8">

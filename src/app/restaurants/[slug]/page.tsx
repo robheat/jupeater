@@ -4,10 +4,12 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
 import { submitRestaurantReview } from "@/app/restaurants/[slug]/actions";
+import { CategoryLinks } from "@/components/category-links";
 import { RestaurantCard } from "@/components/restaurant-card";
 import { SiteHeader } from "@/components/site-header";
 import { getPublishedReviews } from "@/lib/backend";
 import { parseOpeningHours } from "@/lib/hours";
+import { getCategoriesForRestaurant } from "@/lib/restaurant-categories";
 import { getRelatedRestaurants, getRestaurantBySlug, getRestaurants, type Restaurant } from "@/lib/restaurants";
 import { SITE_URL } from "@/lib/site";
 
@@ -114,6 +116,10 @@ export default async function RestaurantDetailPage({
 
   const publishedReviews = await getPublishedReviews(slug);
   const relatedRestaurants = getRelatedRestaurants(restaurant);
+  const allRelatedInNeighborhood = relatedRestaurants.every(
+    (related) => related.neighborhood === restaurant.neighborhood,
+  );
+  const categories = getCategoriesForRestaurant(restaurant.slug);
 
   const averageRating =
     publishedReviews.length > 0
@@ -303,10 +309,21 @@ export default async function RestaurantDetailPage({
             events.
           </p>
 
+          {categories.length > 0 && (
+            <div className="mt-8">
+              <h2 className="mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-teal-700">
+                Restaurant lists featuring {restaurant.name}
+              </h2>
+              <CategoryLinks categories={categories} />
+            </div>
+          )}
+
           {relatedRestaurants.length > 0 && (
             <div className="mt-8">
               <h2 className="text-sm font-semibold uppercase tracking-[0.16em] text-teal-700">
-                More in {restaurant.neighborhood}
+                {allRelatedInNeighborhood
+                  ? `More in ${restaurant.neighborhood}`
+                  : `More restaurants like ${restaurant.name}`}
               </h2>
               <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {relatedRestaurants.map((related) => (

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 
+import { CategoryLinks } from "@/components/category-links";
 import { RestaurantCard } from "@/components/restaurant-card";
 import { SiteHeader } from "@/components/site-header";
 import { getRestaurantCategories } from "@/lib/restaurant-categories";
@@ -13,13 +14,8 @@ export const metadata: Metadata = {
   alternates: { canonical: SITE_URL },
 };
 
-const HOMEPAGE_CATEGORY_LIMIT = 8;
-
 export default function Home() {
   const featuredRestaurants = getFeaturedRestaurants();
-  const categories = getRestaurantCategories();
-  const homepageCategories = categories.slice(0, HOMEPAGE_CATEGORY_LIMIT);
-  const hasMoreCategories = categories.length > HOMEPAGE_CATEGORY_LIMIT;
 
   return (
     <div className="page-shell min-h-screen">
@@ -43,24 +39,8 @@ export default function Home() {
             and price, then open each listing for hours, maps, and directions.
           </p>
 
-          <div className="mt-6 flex flex-wrap gap-2">
-            {homepageCategories.map((category) => (
-              <Link
-                key={category.slug}
-                href={`/categories/${category.slug}`}
-                className="rounded-full border border-teal-900/20 bg-white/80 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-teal-900"
-              >
-                {category.keyword}
-              </Link>
-            ))}
-            {hasMoreCategories && (
-              <Link
-                href="/categories"
-                className="rounded-full border border-teal-900/20 bg-white/80 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.12em] text-teal-900"
-              >
-                View All Categories
-              </Link>
-            )}
+          <div className="mt-6">
+            <CategoryLinks categories={getRestaurantCategories()} />
           </div>
 
           <div className="mt-8 flex flex-wrap gap-3">

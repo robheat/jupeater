@@ -3,9 +3,11 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 
+import { CategoryLinks } from "@/components/category-links";
 import { RestaurantCard } from "@/components/restaurant-card";
 import { SiteHeader } from "@/components/site-header";
 import {
+  getRelatedCategories,
   getRestaurantCategories,
   getRestaurantCategoryBySlug,
   getRestaurantsForCategory,
@@ -132,6 +134,11 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
               <RestaurantCard key={restaurant.slug} restaurant={restaurant} priority={index < 3} />
             ))}
           </div>
+        </section>
+
+        <section className="mt-10">
+          <h2 className="display-title mb-4 text-3xl text-teal-900">More Jupiter restaurant lists</h2>
+          <CategoryLinks categories={getRelatedCategories(slug)} />
         </section>
       </main>
     </div>
