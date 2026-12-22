@@ -1176,15 +1176,19 @@ const restaurants: Restaurant[] = [
     priceTier: "$$",
     cuisines: ["Greek", "Mediterranean"],
     description:
-      "A newly opened Greek restaurant in the Tequesta Shoppes Plaza serving bold Mediterranean flavors and handcrafted cocktails - tableside-flamed saganaki, souvlaki skewers, char-broiled octopus, and mezedes built around authentic Greek feta and wood-fired sourdough pita.",
+      "A Greek restaurant in the Tequesta Shoppes Plaza serving bold Mediterranean flavors and handcrafted cocktails - tableside-flamed saganaki, souvlaki skewers, stone-oven fired octopus, lamb chops, and house-made dips with sourdough pita. A separate happy hour menu has lower prices on dips, mezedes like spanakopita and feta fries, cocktails, and wine by the glass.",
     hours: [
       "Mon: Closed",
       "Tue-Sun: 12:00 PM - 10:00 PM",
     ],
     phone: "(561) 510-3381",
     website: "https://dimisgreekhouse.com",
+    menuUrl: "https://dimisgreekhouse.com/menu.html",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Dimi%27s+Greek+House%2C+157+US+Highway+1%2C+Tequesta%2C+FL+33469",
-    photoUrls: [],
+    photoUrls: [
+      "/restaurants/dimis-greek-house/dimis-greek-house-1.jpg",
+      "/restaurants/dimis-greek-house/dimis-greek-house-2.jpg",
+    ],
     featured: false,
     dietaryOptions: ["Vegetarian Options", "Gluten-Sensitive Options"],
     lastVerified: "2026-12-22",
