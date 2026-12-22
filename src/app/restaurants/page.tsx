@@ -15,9 +15,9 @@ import {
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: `All ${getRestaurants().length} Jupiter FL Area Restaurants`,
+  title: `Jupiter FL Restaurants: ${getRestaurants().length} Local Places to Eat`,
   description:
-    "Browse and filter every Jupiter-area restaurant by neighborhood, cuisine and price, with hours, phone numbers and photos.",
+    "Find a place to eat near you in Jupiter, Tequesta, Juno Beach or Palm Beach Gardens. Filter by cuisine, neighborhood and price, with hours and photos.",
   alternates: { canonical: `${SITE_URL}/restaurants` },
 };
 
@@ -68,10 +68,10 @@ export default async function RestaurantsPage({ searchParams }: RestaurantsPageP
 
       <main className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6">
         <section className="glass-card rounded-3xl p-6 sm:p-8">
-          <h1 className="display-title text-4xl text-teal-900 sm:text-5xl">All Area Dining Options</h1>
+          <h1 className="display-title text-4xl text-teal-900 sm:text-5xl">Jupiter FL Restaurants</h1>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-700 sm:text-base">
-            Filter by neighborhood, cuisine, and price tier. This is the first implementation pass
-            and will expand to full city coverage.
+            Every restaurant we list in Jupiter, Tequesta, Juno Beach, and Palm Beach Gardens. Filter
+            by neighborhood, cuisine, and price, then open a listing for hours, photos, and directions.
           </p>
 
           <form className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">

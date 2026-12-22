@@ -51,7 +51,7 @@ const faqs: FaqItem[] = [
     slug: "sushi",
     question: "What's the best sushi in Jupiter, FL?",
     answer:
-      "Jupiter's sushi restaurants split between Asian kitchens that pair rolls with Thai, Japanese, or fusion menus (like Thai Lotus, 2 Vinez, and Hokkaido, which adds tableside hibachi) and seafood restaurants with a sushi bar alongside the rest of the menu (like Dive Bar and Hog Snappers). Blackbird Modern Asian is the most upscale option.",
+      "Jupiter's sushi restaurants split between Asian kitchens that pair rolls with Thai, Japanese, or fusion menus (like Thai Lotus, 2 Vinez, and Hokkaido, which adds tableside hibachi) and seafood restaurants with a sushi bar alongside the rest of the menu (like Dive Bar and Hog Snappers).",
     linkHref: "/categories/best-sushi-restaurants-jupiter-fl",
     linkLabel: "Browse sushi restaurants in Jupiter FL",
   },
@@ -67,7 +67,7 @@ const faqs: FaqItem[] = [
     slug: "happy-hour",
     question: "Where can I find happy hour specials in Jupiter, FL?",
     answer:
-      "Several Jupiter restaurants run a dedicated happy hour, including waterfront spots like U-Tiki Beach and Zunzibar, neighborhood bars like Hap & Hooch, and newer openings like Lucky Shuck and SaltBird. Specials and time windows shift seasonally, so it's worth confirming current hours directly before you go.",
+      "On weekdays, Guanabanas, Lucky Shuck and Dive Bar run happy hour from 3 to 6 PM, and U-Tiki Beach from 4:30 to 6 PM. Daily options include Zunzibar (2 to 5 PM and 8 to 10 PM), Thirsty Turtle in Juno Beach (2 to 6 PM) and The Twisted Tuna (3:30 to 6:30 PM). Times can change with the season, so confirm with the restaurant before you go.",
     linkHref: "/categories/best-happy-hour-restaurants-jupiter-fl",
     linkLabel: "Browse happy hour restaurants in Jupiter FL",
   },

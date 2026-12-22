@@ -7,6 +7,7 @@ import { CategoryLinks } from "@/components/category-links";
 import { RestaurantCard } from "@/components/restaurant-card";
 import { SiteHeader } from "@/components/site-header";
 import {
+  HAPPY_HOUR_SLUG,
   getRelatedCategories,
   getRestaurantCategories,
   getRestaurantCategoryBySlug,
@@ -101,7 +102,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
       <main className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6">
         <section className="glass-card rounded-3xl p-6 sm:p-8">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-teal-700">
-            Local Search Category
+            Jupiter Area Dining Guide
           </p>
           <h1 className="display-title mt-3 text-4xl text-teal-900 sm:text-5xl">{category.keyword}</h1>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-700 sm:text-base">
@@ -116,7 +117,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
 
         <section className="glass-card mt-8 rounded-3xl p-6 sm:p-8">
           <h2 className="display-title text-3xl text-teal-900 sm:text-4xl">
-            Local Guide: {category.keyword}
+            How to choose
           </h2>
           <div className="mt-4 space-y-4 text-sm leading-relaxed text-slate-700 sm:text-base">
             {category.seoParagraphs.map((paragraph) => (
@@ -124,6 +125,33 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
             ))}
           </div>
         </section>
+
+        {slug === HAPPY_HOUR_SLUG && (
+          <section className="glass-card mt-8 rounded-3xl p-6 sm:p-8">
+            <h2 className="display-title text-3xl text-teal-900 sm:text-4xl">Happy hour times</h2>
+            <ul className="mt-4 divide-y divide-teal-900/10 text-sm text-slate-700 sm:text-base">
+              {restaurants
+                .filter((restaurant) => restaurant.happyHour)
+                .map((restaurant) => (
+                  <li
+                    key={restaurant.slug}
+                    className="flex flex-col gap-1 py-3 sm:flex-row sm:justify-between sm:gap-6"
+                  >
+                    <span>
+                      <Link
+                        href={`/restaurants/${restaurant.slug}`}
+                        className="font-semibold text-teal-900 underline-offset-4 hover:underline"
+                      >
+                        {restaurant.name}
+                      </Link>{" "}
+                      ({restaurant.neighborhood})
+                    </span>
+                    <span className="sm:text-right">{restaurant.happyHour}</span>
+                  </li>
+                ))}
+            </ul>
+          </section>
+        )}
 
         <section className="mt-8">
           <p className="mb-4 text-sm font-semibold uppercase tracking-[0.18em] text-teal-700">

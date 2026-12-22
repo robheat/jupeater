@@ -92,3 +92,24 @@ export function parseOpeningHours(hours: string[]): OpeningHoursSpecification[] 
 
   return specs;
 }
+
+/** "Mon-Thu: 4:30 PM - 10:00 PM" -> "Mon-Thu 4:30-10 PM", short enough for a meta description. */
+export function formatHoursCompact(hours: string[]): string {
+  return hours
+    .map((line) =>
+      line
+        .replace(/\s*\([^)]*\)/g, "")
+        .replace(/^([A-Za-z-]+):\s*/, "$1 ")
+        .replace(/ Closed$/, " closed")
+        .replace(/:00(?=\s*[AP]M)/gi, "")
+        .replace(
+          /(\d{1,2})(:\d{2})? ([AP]M) - (\d{1,2})(:\d{2})? ([AP]M)/g,
+          (_, startHour, startMin = "", startHalf, endHour, endMin = "", endHalf) => {
+            // "4-10 PM" is clear, but "11-12 AM" for 11 AM to midnight is not.
+            const sameHalf = startHalf === endHalf && Number(startHour) % 12 < Number(endHour) % 12;
+            return `${startHour}${startMin}${sameHalf ? "" : ` ${startHalf}`}-${endHour}${endMin} ${endHalf}`;
+          },
+        ),
+    )
+    .join("; ");
+}

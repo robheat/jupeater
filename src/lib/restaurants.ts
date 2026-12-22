@@ -18,12 +18,16 @@ export type Restaurant = {
   hours: string[];
   phone: string;
   website: string;
+  /** The restaurant's own menu page. */
+  menuUrl?: string;
+  /** Days and times from the restaurant's own site, e.g. "Mon-Fri 4:30-6 PM at the bar". Setting it lists the restaurant on the happy hour page. */
+  happyHour?: string;
   mapUrl: string;
   photoUrls: string[];
   featured: boolean;
   dietaryOptions: string[];
   lastVerified: string;
-  /** Overrides the generated "<name> <city> FL: Hours, Phone & Photos" page title (the layout still appends " | Jupeater"). Only promise what the page shows. */
+  /** Overrides the generated "<name> <city> FL: Hours, Menu & Happy Hour" page title (the layout still appends " | Jupeater"). Only promise what the page shows. */
   seoTitle?: string;
   /** Overrides the meta description lead-in; the restaurant's hours are appended automatically so they can't drift. */
   seoSummary?: string;
@@ -46,13 +50,14 @@ const restaurants: Restaurant[] = [
     description:
       "A fully open-air waterfront restaurant and bar under woven tiki huts and banyan trees, founded in 2004 by local surfers. Serves Florida-sourced seafood and tropical fare, with live music on its tiki stage and a Sunday brunch.",
     hours: [
-      "Mon-Tue: 11:30 AM - 9:00 PM",
-      "Wed-Thu: 11:30 AM - 10:00 PM",
+      "Mon-Thu: 11:30 AM - 9:00 PM",
       "Fri-Sat: 11:30 AM - 11:00 PM",
       "Sun: 10:00 AM - 9:00 PM (Brunch 10 AM - 2 PM)",
     ],
     phone: "(561) 747-8878",
     website: "https://www.guanabanas.com",
+    menuUrl: "https://www.guanabanas.com/food-drink-menus/",
+    happyHour: "Mon-Fri 3-6 PM",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Guanabanas%2C+960+N+Highway+A1A%2C+Jupiter%2C+FL+33477",
     photoUrls: [
       "/restaurants/guanabanas/guanabanas-1.jpg",
@@ -61,7 +66,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: true,
     dietaryOptions: ["Gluten-Sensitive Options"],
-    lastVerified: "2026-07-21",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "u-tiki-beach",
@@ -85,6 +90,8 @@ const restaurants: Restaurant[] = [
     ],
     phone: "(561) 406-2210",
     website: "https://www.utikibeach.com",
+    menuUrl: "https://www.utikibeach.com/menu-1",
+    happyHour: "Mon-Fri 4:30-6 PM at the bar",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=U-Tiki+Beach%2C+1095+N+Highway+A1A%2C+Jupiter%2C+FL+33477",
     photoUrls: [
       "/restaurants/u-tiki-beach/u-tiki-beach-1.jpg",
@@ -98,7 +105,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: true,
     dietaryOptions: ["Vegetarian Options"],
-    lastVerified: "2026-07-21",
+    lastVerified: "2026-12-22",
     // Search Console: nearly all impressions are name searches (utiki, u tiki jupiter) plus hours/reservations intent.
     seoSummary: "Dog-friendly waterfront tiki bar at Jupiter Inlet Marina with lighthouse views and beach seating.",
   },
@@ -115,7 +122,7 @@ const restaurants: Restaurant[] = [
     priceTier: "$$",
     cuisines: ["Seafood", "Global"],
     description:
-      "A no-frills, strip-mall seafood shack in Jupiter Square on US-1 known for creatively crusted fresh fish, craft cocktails, and nightly live music. Founded in 2002 by chef Mike Moir.",
+      "A no-frills, strip-mall seafood shack in Jupiter Square on US-1 known for creatively crusted fresh fish, craft cocktails, and nightly live music. Founded in 2002 by chef Mike Moir. It's walk-in only, with no reservations.",
     hours: [
       "Mon-Sat: 11:00 AM - 4:00 PM (Lunch)",
       "Mon-Thu: 4:00 PM - 9:00 PM (Dinner)",
@@ -124,6 +131,8 @@ const restaurants: Restaurant[] = [
     ],
     phone: "(561) 741-3626",
     website: "https://littlemoirsfoodshack.com",
+    menuUrl: "https://littlemoirsfoodshack.com/menu-and-daily-specials/",
+    happyHour: "Mon-Fri 2-6 PM on the Maxi's Lineup side",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Little+Moir's+Food+Shack%2C+103+S+US+Highway+1%2C+Ste+D3%2C+Jupiter%2C+FL+33477",
     photoUrls: [
       "https://littlemoirsfoodshack.com/wp-content/uploads/2024/05/Food-Shack-Hero-Background-2.webp",
@@ -132,7 +141,8 @@ const restaurants: Restaurant[] = [
     ],
     featured: true,
     dietaryOptions: ["Gluten-Sensitive Options"],
-    lastVerified: "2026-07-21",
+    lastVerified: "2026-12-22",
+    seoSummary: "Walk-in-only seafood shack in Jupiter Square.",
   },
   {
     slug: "jettys-waterfront",
@@ -376,6 +386,8 @@ const restaurants: Restaurant[] = [
     ],
     phone: "(561) 747-4767",
     website: "https://divebarrestaurant.com",
+    menuUrl: "https://divebarrestaurant.com/menu/",
+    happyHour: "Mon-Fri 3-6 PM at the bar and on the patio",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Dive+Bar+Restaurant%2C+318+S+US+Highway+1%2C+Jupiter%2C+FL+33477",
     photoUrls: [
       "/restaurants/dive-bar-restaurant/dive-bar-restaurant-1.jpg",
@@ -400,13 +412,15 @@ const restaurants: Restaurant[] = [
     waterfront: true,
     dogFriendly: true,
     description:
-      "Zunzibar's first Florida location serves chef-driven coastal plates — Peruvian chicken skewers, snow crab with Cajun butter, blackened mahi with mango slaw — alongside curated cocktails on an outdoor patio, with daily happy hour from 4-7 PM.",
+      "Zunzibar's first Florida location serves chef-driven coastal plates — Peruvian chicken skewers, snow crab with Cajun butter, blackened mahi with mango slaw — alongside curated cocktails on an outdoor patio, with daily happy hour from 2 to 5 PM and again from 8 to 10 PM.",
     hours: [
-      "Sun-Thu: 12:00 PM - 9:00 PM",
-      "Fri-Sat: 12:00 PM - 10:00 PM",
+      "Sun-Thu: 11:00 AM - 10:00 PM",
+      "Fri-Sat: 11:00 AM - 12:00 AM",
     ],
     phone: "(561) 453-4333",
     website: "https://zunzibar.com/locations/jupiter-fl",
+    menuUrl: "https://zunzibar.com/locations/jupiter-fl/menu",
+    happyHour: "Daily 2-5 PM and 8-10 PM",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Zunzibar%2C+80+Intracoastal+Point+Dr%2C+Jupiter%2C+FL+33477",
     photoUrls: [
       "https://cdn.sanity.io/images/kllt83hn/production/707eaeeabeab5263d595b335c5ec38d4c84b5f66-4120x3971.jpg",
@@ -415,7 +429,8 @@ const restaurants: Restaurant[] = [
     ],
     featured: true,
     dietaryOptions: ["Gluten-Sensitive Options"],
-    lastVerified: "2026-08-02",
+    lastVerified: "2026-12-22",
+    seoSummary: "Coastal plates and cocktails on an open-air patio.",
   },
   {
     slug: "2-vinez",
@@ -439,6 +454,7 @@ const restaurants: Restaurant[] = [
     ],
     phone: "(561) 745-6262",
     website: "https://www.2vinezjupiter.com",
+    menuUrl: "https://www.2vinezjupiter.com/menus",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=2+Vinez%2C+287+E+Indiantown+Rd%2C+Ste+B2%2C+Jupiter%2C+FL+33477",
     photoUrls: [
       "https://cdn.res-discover.com/2-vinez/15482-albums-4.jpg",
@@ -625,6 +641,8 @@ const restaurants: Restaurant[] = [
     ],
     phone: "(561) 406-2188",
     website: "https://thetwistedtuna.com/jupiter/",
+    menuUrl: "https://thetwistedtuna.com/food-menu/",
+    happyHour: "Daily 3:30-6:30 PM",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=The+Twisted+Tuna%2C+353+S+US+Highway+1%2C+Jupiter%2C+FL+33477",
     photoUrls: [
       "https://thetwistedtuna.com/wp-content/uploads/2025/01/twisted-tuna-sushi-sunday-special.jpg",
@@ -681,13 +699,14 @@ const restaurants: Restaurant[] = [
     description:
       "A scratch-kitchen bar and grill in Bluffs Square Shoppes known for smashburgers, wings, and comfort-food classics, backed by an outstanding cocktail program and daily happy hour.",
     hours: [
-      "Mon: Closed",
-      "Tue-Thu: 3:00 PM - 10:00 PM",
+      "Mon-Thu: 3:00 PM - 10:00 PM",
       "Fri-Sat: 12:00 PM - 10:00 PM",
       "Sun: 12:00 PM - 8:00 PM",
     ],
     phone: "(561) 320-1182",
     website: "https://www.hapandhooch.com",
+    menuUrl: "https://www.hapandhooch.com/menu",
+    happyHour: "Daily from open to 6 PM, and 9 PM to close",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Hap+%26+Hooch%2C+4050+US+Highway+1+S%2C+Unit+309%2C+Jupiter%2C+FL+33477",
     photoUrls: [
       "https://images.squarespace-cdn.com/content/v1/6837911665f29b77a6240414/f910b444-2eb3-45df-a17b-37b1397ac757/Burger.JPG",
@@ -696,7 +715,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Vegetarian Options"],
-    lastVerified: "2026-08-03",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "thirsty-turtle-seagrill",
@@ -712,7 +731,7 @@ const restaurants: Restaurant[] = [
     cuisines: ["Seafood", "American"],
     dogFriendly: true,
     description:
-      "A sports-bar seafood grill just south of Jupiter serving coconut shrimp salad, firecracker shrimp tacos, and award-winning wings, with a rotating craft beer list and outdoor seating.",
+      "A sports-bar seafood grill just south of Jupiter serving coconut shrimp salad, firecracker shrimp tacos, and award-winning wings, with a rotating craft beer list and outdoor seating. Tables are first-come, first-served, with no reservations.",
     hours: [
       "Mon-Thu: 11:30 AM - 10:00 PM",
       "Fri-Sat: 11:30 AM - 11:00 PM",
@@ -720,6 +739,8 @@ const restaurants: Restaurant[] = [
     ],
     phone: "(561) 627-8991",
     website: "https://thirstyturtlefl.com/juno-beach/",
+    menuUrl: "https://thirstyturtlefl.com/menu/",
+    happyHour: "Daily 2-6 PM, dine-in only",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Thirsty+Turtle+Seagrill%2C+13981+US+Highway+1%2C+Juno+Beach%2C+FL+33408",
     photoUrls: [
       "https://thirstyturtlefl.com/wp-content/uploads/2024/04/ThirtstyTurtle_CoconutShrimpSalad_2880x2304.jpg",
@@ -728,7 +749,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Gluten-Sensitive Options"],
-    lastVerified: "2026-08-03",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "hog-snappers-shack-and-sushi",
@@ -908,6 +929,8 @@ const restaurants: Restaurant[] = [
     ],
     phone: "(561) 532-3331",
     website: "https://www.luckyshuckjupiter.com",
+    menuUrl: "https://www.luckyshuckjupiter.com/food-and-drinks/",
+    happyHour: "Mon-Fri 3-6 PM at the bar",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Lucky+Shuck%2C+1116+Love+St%2C+Jupiter%2C+FL+33477",
     photoUrls: [
       "https://images.getbento.com/accounts/12db1d42ec807dcf9b60ce4df8cdecb7/media/images/LuckyShuck_HoldMyBeer.jpg",
@@ -916,7 +939,8 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Gluten-Sensitive Options"],
-    lastVerified: "2026-08-10",
+    lastVerified: "2026-12-22",
+    seoSummary: "Waterfront oyster bar and seafood shack on the Jupiter Inlet.",
   },
   {
     slug: "dune-dog-cafe",
@@ -970,6 +994,8 @@ const restaurants: Restaurant[] = [
     ],
     phone: "(561) 277-9188",
     website: "https://www.lewissteakhouse.com",
+    menuUrl: "https://www.lewissteakhouse.com/menu",
+    happyHour: "Daily 4-6 PM",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Lewis+Steakhouse%2C+6390+W+Indiantown+Rd%2C+Ste+59%2C+Jupiter%2C+FL+33458",
     photoUrls: [
       "https://www.lewissteakhouse.com/content/images/thumbs/0000058_surf-n-turf.jpeg",
@@ -978,7 +1004,8 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Gluten-Sensitive Options"],
-    lastVerified: "2026-08-10",
+    lastVerified: "2026-12-22",
+    seoSummary: "Dry-aged USDA Prime steaks and craft cocktails in West Jupiter.",
   },
   {
     slug: "blackbird-modern-asian",
@@ -991,9 +1018,9 @@ const restaurants: Restaurant[] = [
     },
     neighborhood: "Tequesta",
     priceTier: "$$$",
-    cuisines: ["Asian", "Sushi"],
+    cuisines: ["Asian"],
     description:
-      "A striking modern Asian restaurant near the Jupiter-Tequesta line, where a 12-foot golden Buddha and a color-changing cherry blossom tree set the scene for chef-driven dishes spanning Japan, Thailand, China, Korea, and Vietnam - from Chinese BBQ short ribs to bao buns and inventive sushi rolls. A polished, romantic atmosphere and craft cocktail program make it a top pick for date night.",
+      "A striking modern Asian restaurant near the Jupiter-Tequesta line, where a 12-foot golden Buddha and a color-changing cherry blossom tree set the scene for chef-driven dishes spanning Japan, Thailand, China, Korea, and Vietnam - from Chinese BBQ short ribs and bao buns to crispy rice topped with truffle salmon or tuna poke. A polished, romantic atmosphere and craft cocktail program make it a top pick for date night.",
     hours: [
       "Mon-Thu: 4:00 PM - 10:00 PM",
       "Fri-Sat: 4:00 PM - 11:00 PM",
@@ -1001,6 +1028,8 @@ const restaurants: Restaurant[] = [
     ],
     phone: "(561) 589-7505",
     website: "https://www.blackbirdmodernasian.com",
+    menuUrl: "https://www.blackbirdmodernasian.com/menus/",
+    happyHour: "Mon 4-10 PM, Tue-Sun 4-6 PM",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Blackbird+Modern+Asian%2C+1511+N+Old+Dixie+Hwy%2C+Jupiter%2C+FL+33469",
     photoUrls: [
       "https://images.getbento.com/accounts/614949c1810e09f6eae4e906681ff71b/media/images/68138fl-blackbird-modern-asian-restaurant-jupiter-02.JPG",
@@ -1009,7 +1038,8 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Vegetarian Options", "Gluten-Sensitive Options"],
-    lastVerified: "2026-08-10",
+    lastVerified: "2026-12-22",
+    seoSummary: "Dim sum, crispy rice and craft cocktails near the Jupiter-Tequesta line.",
   },
   {
     slug: "little-moirs-sweet-fish",
@@ -1117,11 +1147,13 @@ const restaurants: Restaurant[] = [
       "A New Orleans-inspired Cajun kitchen and whiskey bar in Palm Beach Gardens' Downtown at the Gardens, known for baked garlic butter and Rockefeller oysters, gumbo ya ya, and a lively happy hour. The lounge-style bar area and patio seating make it a popular casual spot for groups and late-night bites.",
     hours: [
       "Mon-Thu: 11:30 AM - 11:00 PM",
-      "Fri-Sat: 11:00 AM - 1:00 AM",
+      "Fri: 11:30 AM - 1:00 AM",
+      "Sat: 11:00 AM - 1:00 AM",
       "Sun: 11:00 AM - 10:00 PM",
     ],
     phone: "(561) 782-6344",
     website: "https://voodoobayou.com/palmbeachgardens/",
+    menuUrl: "https://voodoobayou.com/menu/",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Voodoo+Bayou%2C+11701+Lake+Victoria+Gardens+Ave%2C+Ste+5095%2C+Palm+Beach+Gardens%2C+FL+33410",
     photoUrls: [
       "https://voodoobayou.com/wp-content/uploads/2024/05/PBG-5-scaled-1.jpg",
@@ -1129,7 +1161,8 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Vegetarian Options", "Gluten-Sensitive Options"],
-    lastVerified: "2026-08-10",
+    lastVerified: "2026-12-22",
+    seoSummary: "Cajun kitchen and whiskey bar in Downtown at the Gardens.",
   },
   {
     slug: "ela-curry-and-cocktails",
@@ -1150,6 +1183,8 @@ const restaurants: Restaurant[] = [
     ],
     phone: "(561) 345-2196",
     website: "https://www.elacurryandcocktails.com",
+    menuUrl: "https://www.elacurryandcocktails.com/menus/",
+    happyHour: "Daily 3-6 PM at the bars and lounge",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Ela+Curry+%26+Cocktails%2C+4650+Donald+Ross+Rd%2C+Ste+100%2C+Palm+Beach+Gardens%2C+FL+33418",
     photoUrls: [
       "https://images.getbento.com/accounts/285b30568c659265cd92d7f25f8e26b8/media/images/31351Ella-574.jpg",
@@ -1158,7 +1193,8 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Vegetarian Options", "Vegan Options", "Gluten-Sensitive Options"],
-    lastVerified: "2026-08-26",
+    lastVerified: "2026-12-22",
+    seoTitle: "Ela Curry Palm Beach Gardens: Hours & Menu",
   },
   {
     slug: "dimis-greek-house",
@@ -1203,7 +1239,7 @@ const restaurants: Restaurant[] = [
     priceTier: "$$",
     cuisines: ["Japanese", "Sushi"],
     description:
-      "A longtime Abacoa Town Center favorite where chefs cook steak, seafood, and fried rice on teppanyaki grills right at your table, alongside a full sushi bar and a lounge bar with TVs and saketinis. The tableside cooking show makes it a go-to for family birthdays and group dinners, and the bar runs a happy hour menu.",
+      "A longtime Abacoa Town Center favorite where chefs cook steak, seafood, and fried rice on teppanyaki grills right at your table, alongside a full sushi bar and a lounge bar with TVs and saketinis. The tableside cooking show makes it a go-to for family birthdays and group dinners, and there is a daily happy hour menu from 4 to 6 PM.",
     hours: [
       "Mon-Thu: 4:00 PM - 10:00 PM",
       "Fri-Sat: 4:00 PM - 11:00 PM",
@@ -1211,6 +1247,8 @@ const restaurants: Restaurant[] = [
     ],
     phone: "(561) 799-7999",
     website: "https://hokkaidohibachi.com",
+    menuUrl: "https://hokkaidohibachi.com/our-menu/",
+    happyHour: "Daily 4-6 PM",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Hokkaido+Hibachi+%26+Sushi%2C+1200+Town+Center+Dr%2C+Ste+125%2C+Jupiter%2C+FL+33458",
     photoUrls: [
       "/restaurants/hokkaido-hibachi-sushi/hokkaido-hibachi-sushi-1.jpg",
@@ -1219,7 +1257,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Vegetarian Options"],
-    lastVerified: "2026-11-12",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "1000-north",
@@ -1243,6 +1281,7 @@ const restaurants: Restaurant[] = [
     ],
     phone: "(561) 570-1000",
     website: "https://1000north.com",
+    menuUrl: "https://1000north.com/menus/",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=1000+North%2C+1000+N+US+Highway+1%2C+Jupiter%2C+FL+33477",
     photoUrls: [
       "https://1000north.com/wp-content/uploads/2021/11/Home_The_Terrace_600x400.jpg",
@@ -1251,7 +1290,8 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: [],
-    lastVerified: "2026-11-20",
+    lastVerified: "2026-12-22",
+    seoSummary: "Waterfront dining with Jupiter Lighthouse views. Reservations open to the public.",
   },
   {
     slug: "saltbird-kitchen-and-bar",
@@ -1274,6 +1314,7 @@ const restaurants: Restaurant[] = [
     ],
     phone: "(561) 972-4672",
     website: "https://saltbirdjupiter.com",
+    happyHour: "Tue-Fri 4-6 PM",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=SaltBird+Kitchen+%26+Bar%2C+251+US+Highway+1%2C+Jupiter%2C+FL+33477",
     photoUrls: [
       "https://cdn.prod.website-files.com/6a04b65f38fb15ab120cc1a1/6a3d5e0d8239a8bdae2b9edf_SB%20Dinning%20Interior%20Large-p-1080.jpeg",
@@ -1366,11 +1407,13 @@ const restaurants: Restaurant[] = [
     ],
     phone: "(561) 623-0127",
     website: "https://www.roccostacos.com/location/roccos-tacos-palm-beach-gardens/",
+    menuUrl: "https://www.roccostacos.com/palm-beach-gardens/",
+    happyHour: "Daily 4-7 PM at the bar",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Rocco%27s+Tacos+%26+Tequila+Bar%2C+5090+PGA+Blvd%2C+Palm+Beach+Gardens%2C+FL+33418",
     photoUrls: ["https://images.getbento.com/accounts/82220eceb171ae867b1f76b7c3a65dad/media/images/61454579677902PGA.jpg"],
     featured: false,
     dietaryOptions: ["Vegetarian Options"],
-    lastVerified: "2026-11-20",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "latitudes-jupiter-beach-resort",
@@ -1392,6 +1435,8 @@ const restaurants: Restaurant[] = [
     ],
     phone: "(561) 745-7120",
     website: "https://www.opalcollection.com/jupiter-beach/restaurants/latitudes/",
+    menuUrl: "https://www.opalcollection.com/jupiter-beach/restaurants/latitudes/menu/all-day/",
+    happyHour: "Mon-Fri 4-6 PM",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Latitudes%2C+Jupiter+Beach+Resort%2C+5+N+Highway+A1A%2C+Jupiter%2C+FL+33477",
     photoUrls: [
       "/restaurants/latitudes-jupiter-beach-resort/latitudes-jupiter-beach-resort-1.jpg",
@@ -1408,6 +1453,8 @@ const restaurants: Restaurant[] = [
     featured: false,
     dietaryOptions: [],
     lastVerified: "2026-11-27",
+    seoTitle: "Latitudes at Jupiter Beach Resort: Hours & Menu",
+    seoSummary: "Oceanfront dining at Jupiter Beach Resort. Flat $6 parking.",
   },
 ];
 

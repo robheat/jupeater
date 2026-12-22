@@ -4,10 +4,12 @@ import type { Metadata } from "next";
 import { RestaurantMapLoader } from "@/components/restaurant-map-loader";
 import { SiteHeader } from "@/components/site-header";
 import { getRestaurants } from "@/lib/restaurants";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Jupiter FL Restaurant Map",
-  description: `See all ${getRestaurants().length} Jupiter-area restaurants on an interactive map, from Juno Beach to Tequesta.`,
+  description: `See all ${getRestaurants().length} Jupiter-area restaurants on an interactive map, from Palm Beach Gardens to Tequesta, with addresses and directions.`,
+  alternates: { canonical: `${SITE_URL}/map` },
 };
 
 export default function MapPage() {
@@ -22,10 +24,10 @@ export default function MapPage() {
 
       <main className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6">
         <section className="glass-card rounded-3xl p-6 sm:p-8">
-          <h1 className="display-title text-4xl text-teal-900 sm:text-5xl">Map View</h1>
+          <h1 className="display-title text-4xl text-teal-900 sm:text-5xl">Jupiter FL Restaurant Map</h1>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-700 sm:text-base">
-            Every current listing is plotted on an interactive Jupiter-area map. Pan, zoom, or tap a
-            pin for directions.
+            Every restaurant we list in Jupiter, Tequesta, Juno Beach, and Palm Beach Gardens. Pan,
+            zoom, or tap a pin for directions.
           </p>
 
           <div className="relative mt-6 overflow-hidden rounded-3xl border border-teal-900/20 bg-[#eff7f2] shadow-[0_18px_50px_rgba(8,57,66,0.12)]">

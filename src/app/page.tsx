@@ -11,6 +11,8 @@ import { SITE_URL } from "@/lib/site";
 export const metadata: Metadata = {
   // Brand last: the homepage's searches are "jupiter restaurants" / "waterfront restaurants jupiter", not "jupeater".
   title: { absolute: "Jupiter FL Restaurants & Waterfront Dining Guide | Jupeater" },
+  description:
+    "A local guide to restaurants in Jupiter, FL, Tequesta, Juno Beach and Palm Beach Gardens: waterfront dining, seafood, brunch, happy hour and date night.",
   alternates: { canonical: SITE_URL },
 };
 

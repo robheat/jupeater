@@ -9,9 +9,9 @@ import {
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Jupiter FL Restaurants by Category",
+  title: "Best Restaurants in Jupiter FL by Category",
   description:
-    "Find the best Jupiter-area restaurants by category: waterfront, seafood, sushi, Italian, Mexican, brunch, happy hour, date night, family friendly and more.",
+    "The best restaurants in Jupiter, FL by what you're after: waterfront, seafood, sushi, Italian, Mexican, brunch, happy hour, date night, kid-friendly and more.",
   alternates: { canonical: `${SITE_URL}/categories` },
 };
 
@@ -27,10 +27,10 @@ export default function CategoriesPage() {
 
       <main className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6">
         <section className="glass-card rounded-3xl p-6 sm:p-8">
-          <h1 className="display-title text-4xl text-teal-900 sm:text-5xl">Restaurant Categories</h1>
+          <h1 className="display-title text-4xl text-teal-900 sm:text-5xl">Best Restaurants in Jupiter FL</h1>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-700 sm:text-base">
-            Explore high-intent local dining searches for Jupiter, Tequesta, Juno Beach, and Palm
-            Beach Gardens.
+            Pick what you&apos;re in the mood for. Each list covers Jupiter, Tequesta, Juno Beach, and
+            Palm Beach Gardens, with hours, prices, and photos for every restaurant.
           </p>
         </section>
 

@@ -8,7 +8,7 @@ import { CategoryLinks } from "@/components/category-links";
 import { RestaurantCard } from "@/components/restaurant-card";
 import { SiteHeader } from "@/components/site-header";
 import { getPublishedReviews } from "@/lib/backend";
-import { parseOpeningHours } from "@/lib/hours";
+import { formatHoursCompact, parseOpeningHours } from "@/lib/hours";
 import { getCategoriesForRestaurant } from "@/lib/restaurant-categories";
 import { getRelatedRestaurants, getRestaurantBySlug, getRestaurants, type Restaurant } from "@/lib/restaurants";
 import { SITE_URL } from "@/lib/site";
@@ -52,6 +52,8 @@ function restaurantSeoTitle(restaurant: Restaurant): string {
     ? `${restaurant.name} FL`
     : `${restaurant.name} ${city} FL`;
   const candidates = [
+    ...(restaurant.menuUrl && restaurant.happyHour ? [`${place}: Hours, Menu & Happy Hour`] : []),
+    ...(restaurant.menuUrl ? [`${place}: Hours & Menu`] : []),
     `${place}: Hours, Phone & Photos`,
     `${place}: Hours & Phone`,
     `${place}: Hours`,
@@ -62,10 +64,15 @@ function restaurantSeoTitle(restaurant: Restaurant): string {
 
 function restaurantSeoDescription(restaurant: Restaurant): string {
   const lead = (restaurant.seoSummary ?? restaurant.tagline).trim().replace(/([^.!?])$/, "$1.");
-  const withHours = `${lead} Hours: ${restaurant.hours.join("; ")}.`;
-  if (withHours.length <= MAX_DESCRIPTION_LENGTH) return withHours;
-  const generic = `${lead} Hours, phone, address and photos.`;
-  return generic.length <= MAX_DESCRIPTION_LENGTH ? generic : lead;
+  const withHours = `${lead} Hours: ${formatHoursCompact(restaurant.hours)}.`;
+  const happyHour = restaurant.happyHour ? ` Happy hour: ${restaurant.happyHour}.` : "";
+  const candidates = [
+    withHours + happyHour,
+    withHours,
+    lead + happyHour,
+    `${lead} Hours, phone, address and photos.`,
+  ];
+  return candidates.find((candidate) => candidate.length <= MAX_DESCRIPTION_LENGTH) ?? lead;
 }
 
 export async function generateMetadata({
@@ -150,6 +157,7 @@ export default async function RestaurantDetailPage({
     url: restaurant.website,
     priceRange: restaurant.priceTier,
     servesCuisine: restaurant.cuisines,
+    ...(restaurant.menuUrl ? { hasMenu: restaurant.menuUrl } : {}),
     openingHoursSpecification: parseOpeningHours(restaurant.hours),
     ...(averageRating
       ? {
@@ -223,6 +231,16 @@ export default async function RestaurantDetailPage({
           <p className="mt-4 max-w-3xl text-sm leading-relaxed text-slate-700 sm:text-base">
             {restaurant.description}
           </p>
+          {restaurant.menuUrl && (
+            <a
+              href={restaurant.menuUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="mt-4 inline-flex text-sm font-semibold text-teal-900 underline underline-offset-4"
+            >
+              See the {restaurant.name} menu
+            </a>
+          )}
 
           {restaurant.photoUrls[0] && (
             <div className="relative mt-6 h-64 w-full overflow-hidden rounded-2xl border border-teal-900/15 sm:h-80">
@@ -302,6 +320,14 @@ export default async function RestaurantDetailPage({
                 <li key={row}>{row}</li>
               ))}
             </ul>
+            {restaurant.happyHour && (
+              <>
+                <h2 className="mt-5 text-sm font-semibold uppercase tracking-[0.16em] text-teal-700">
+                  Happy Hour
+                </h2>
+                <p className="mt-2 text-sm text-slate-700">{restaurant.happyHour}</p>
+              </>
+            )}
           </div>
 
           <p className="mt-6 text-xs text-slate-600">

@@ -6,7 +6,7 @@ import { getFaqs } from "@/lib/faq";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Jupiter Dining FAQ",
+  title: "Jupiter FL Restaurant FAQ",
   description:
     "Answers to common questions about dining in Jupiter, FL and nearby Tequesta, Juno Beach, and Palm Beach Gardens.",
   alternates: { canonical: `${SITE_URL}/faq` },
@@ -40,7 +40,7 @@ export default function FaqPage() {
 
       <main className="mx-auto w-full max-w-4xl px-4 py-10 sm:px-6">
         <section className="glass-card rounded-3xl p-6 sm:p-8">
-          <h1 className="display-title text-4xl text-teal-900 sm:text-5xl">Jupiter Dining FAQ</h1>
+          <h1 className="display-title text-4xl text-teal-900 sm:text-5xl">Jupiter FL Restaurant FAQ</h1>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-700 sm:text-base">
             Common questions about eating out in Jupiter, FL and the surrounding coastal towns -
             Tequesta, Juno Beach, and Palm Beach Gardens.
