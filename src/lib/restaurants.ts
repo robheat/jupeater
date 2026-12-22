@@ -208,7 +208,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: true,
     dietaryOptions: ["Gluten-Sensitive Options"],
-    lastVerified: "2026-07-21",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "thai-lotus",
@@ -237,7 +237,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Vegetarian Options", "Vegan Options"],
-    lastVerified: "2026-07-21",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "taco-maki-jupiter",
@@ -267,7 +267,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Vegetarian Options"],
-    lastVerified: "2026-07-21",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "sea-racha-asian-cuisine",
@@ -300,7 +300,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Vegetarian Options", "Vegan Options"],
-    lastVerified: "2026-07-21",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "ruths-chris-steak-house",
@@ -332,7 +332,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: true,
     dietaryOptions: ["Gluten-Sensitive Options"],
-    lastVerified: "2026-07-21",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "lynoras-italian",
@@ -362,7 +362,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Gluten-Sensitive Options"],
-    lastVerified: "2026-07-21",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "dive-bar-restaurant",
@@ -381,8 +381,7 @@ const restaurants: Restaurant[] = [
     description:
       "A waterfront sushi bar and seafood restaurant overlooking the Jupiter Yacht Club Marina along the Riverwalk, known for creative rolls, a raw oyster bar, and an aquarium-lined indoor bar that stays open late.",
     hours: [
-      "Sun-Wed: 11:00 AM - 11:00 PM (Bar until 1:00 AM)",
-      "Thu-Sat: 11:00 AM - 12:00 AM (Bar until 1:00 AM)",
+      "Mon-Sun: 11:00 AM - 1:00 AM",
     ],
     phone: "(561) 747-4767",
     website: "https://divebarrestaurant.com",
@@ -395,7 +394,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Gluten-Sensitive Options"],
-    lastVerified: "2026-08-02",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "zunzibar",
@@ -463,7 +462,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Vegetarian Options"],
-    lastVerified: "2026-08-02",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "niekos-neighborhood-bar",
@@ -485,7 +484,7 @@ const restaurants: Restaurant[] = [
       "Sun: 11:00 AM - 12:00 AM",
     ],
     phone: "(561) 623-0916",
-    website: "https://niekosneighborhood.com",
+    website: "https://niekosneighborhoodbar.com",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Nieko's+Neighborhood+Bar%2C+1153+Town+Center+Dr%2C+Ste+101%2C+Jupiter%2C+FL+33458",
     photoUrls: [
       "https://tfc-uwc.s3.amazonaws.com/Nieko%27s_Neighborhood_Bar_pAWaYI371d_Niekos-Jupiter-New1stPic.jpg",
@@ -494,7 +493,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Vegetarian Options"],
-    lastVerified: "2026-08-02",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "casa-tequila",
@@ -512,7 +511,7 @@ const restaurants: Restaurant[] = [
       "A casual Mexican and Tex-Mex restaurant on West Indiantown Road serving appetizers, small plates, and entrees alongside a full margarita bar, with a private dining room and an outdoor bar patio.",
     hours: ["Mon-Sun: 11:00 AM - 10:00 PM"],
     phone: "(561) 781-3772",
-    website: "https://casatequila.us",
+    website: "https://casatequilamexican.com/home-jupiter/",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Casa+Tequila%2C+4177+W+Indiantown+Rd%2C+Jupiter%2C+FL+33478",
     photoUrls: [
       "https://casatequila.us/order/images/casajupiter2.jpg",
@@ -586,7 +585,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: true,
     dietaryOptions: ["Vegetarian Options", "Gluten-Sensitive Options"],
-    lastVerified: "2026-08-02",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "del-pesto",
@@ -651,7 +650,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Gluten-Sensitive Options"],
-    lastVerified: "2026-08-02",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "arthur-and-sons-ny-italian",
@@ -682,7 +681,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: true,
     dietaryOptions: ["Gluten-Sensitive Options"],
-    lastVerified: "2026-08-03",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "hap-and-hooch",
@@ -755,10 +754,10 @@ const restaurants: Restaurant[] = [
     slug: "hog-snappers-shack-and-sushi",
     name: "Hog Snappers Shack & Sushi",
     tagline: "Neighborhood seafood and sushi spot in Tequesta with a lively bar scene.",
-    address: "900 N US Highway 1, Tequesta, FL 33469",
+    address: "279 US Highway 1, Tequesta, FL 33469",
     location: {
-      lat: 26.9682474,
-      lon: -80.0843162,
+      lat: 26.958396,
+      lon: -80.0841613,
     },
     neighborhood: "Tequesta",
     priceTier: "$$",
@@ -766,13 +765,12 @@ const restaurants: Restaurant[] = [
     description:
       "A longtime Tequesta favorite serving fresh seafood, sushi rolls, and daily chalkboard specials in a casual, local-first setting with indoor and patio seating.",
     hours: [
-      "Mon-Thu: 4:00 PM - 10:00 PM",
-      "Fri-Sat: 4:00 PM - 11:00 PM",
-      "Sun: 4:00 PM - 9:00 PM",
+      "Sun-Thu: 11:00 AM - 10:00 PM",
+      "Fri-Sat: 11:00 AM - 11:00 PM",
     ],
-    phone: "(561) 406-5193",
+    phone: "(561) 401-9309",
     website: "https://www.hogsnappersshackandsushi.com",
-    mapUrl: "https://www.google.com/maps/search/?api=1&query=Hog+Snappers+Shack+%26+Sushi%2C+900+N+US+Highway+1%2C+Tequesta%2C+FL+33469",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=Hog+Snappers+Shack+%26+Sushi%2C+279+US+Highway+1%2C+Tequesta%2C+FL+33469",
     photoUrls: [
       "https://static.wixstatic.com/media/227056_161866b5862a4163994f6f875e869af2~mv2.jpg/v1/fill/w_972,h_600,al_c,q_80,enc_avif,quality_auto/227056_161866b5862a4163994f6f875e869af2~mv2.jpg",
       "https://static.wixstatic.com/media/227056_c124746da1b4473a9aee0f964b8b29da~mv2.jpg/v1/fill/w_972,h_600,al_c,q_80,enc_avif,quality_auto/227056_c124746da1b4473a9aee0f964b8b29da~mv2.jpg",
@@ -780,7 +778,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Gluten-Sensitive Options"],
-    lastVerified: "2026-08-06",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "evo-italian-tequesta",
@@ -797,11 +795,10 @@ const restaurants: Restaurant[] = [
     description:
       "A polished-casual Italian kitchen in Tequesta known for Neapolitan-style pizza, handmade pasta, and a rotating menu of seasonal starters and mains.",
     hours: [
-      "Mon-Thu: 11:30 AM - 9:30 PM",
-      "Fri-Sat: 11:30 AM - 10:00 PM",
-      "Sun: 11:30 AM - 9:00 PM",
+      "Mon-Sat: 4:30 PM - Close",
+      "Sun: Closed",
     ],
-    phone: "(561) 203-9945",
+    phone: "(561) 745-2444",
     website: "https://evoitalian.com",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Evo+Italian%2C+150+N+US+Highway+1%2C+Tequesta%2C+FL+33469",
     photoUrls: [
@@ -811,7 +808,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Vegetarian Options"],
-    lastVerified: "2026-08-06",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "captain-charlies-reef-grill",
@@ -828,11 +825,12 @@ const restaurants: Restaurant[] = [
     description:
       "A local Juno Beach staple serving fresh fish, shellfish, and hearty grill favorites in a relaxed dining room with full-bar service and nightly specials.",
     hours: [
-      "Mon-Thu: 11:30 AM - 9:00 PM",
-      "Fri-Sat: 11:30 AM - 10:00 PM",
-      "Sun: 11:30 AM - 9:00 PM",
+      "Mon-Sat: 11:30 AM - 3:00 PM (Lunch)",
+      "Mon-Thu: 5:00 PM - 9:00 PM (Dinner)",
+      "Fri-Sat: 5:00 PM - 9:30 PM (Dinner)",
+      "Sun: 5:00 PM - 9:00 PM (Dinner)",
     ],
-    phone: "(561) 626-1700",
+    phone: "(561) 624-9924",
     website: "https://www.captaincharliesreefgrillfl.com",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Captain+Charlie's+Reef+Grill%2C+12846+US+Highway+1%2C+Juno+Beach%2C+FL+33408",
     photoUrls: [
@@ -842,16 +840,16 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Gluten-Sensitive Options"],
-    lastVerified: "2026-08-06",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "coolinary-cafe",
     name: "Coolinary Cafe",
     tagline: "Chef-driven New American cuisine with global influences in Palm Beach Gardens.",
-    address: "4580 PGA Blvd, Palm Beach Gardens, FL 33418",
+    address: "4580 Donald Ross Rd, Ste 100, Palm Beach Gardens, FL 33418",
     location: {
-      lat: 26.8391605,
-      lon: -80.1103378,
+      lat: 26.8816585,
+      lon: -80.1069741,
     },
     neighborhood: "Palm Beach Gardens",
     priceTier: "$$$",
@@ -859,13 +857,13 @@ const restaurants: Restaurant[] = [
     description:
       "A destination dining spot in Palm Beach Gardens known for seasonal small plates, seafood-forward entrees, and an extensive wine list in an intimate setting.",
     hours: [
-      "Mon-Thu: 5:00 PM - 9:30 PM",
-      "Fri-Sat: 5:00 PM - 10:00 PM",
+      "Mon-Thu: 4:00 PM - 10:00 PM (Kitchen until 9 PM)",
+      "Fri-Sat: 4:00 PM - 11:00 PM (Kitchen until 9 PM)",
       "Sun: Closed",
     ],
     phone: "(561) 249-6760",
     website: "https://thecoolpig.com",
-    mapUrl: "https://www.google.com/maps/search/?api=1&query=Coolinary+Cafe%2C+4580+PGA+Blvd%2C+Palm+Beach+Gardens%2C+FL+33418",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=Coolinary+Cafe%2C+4580+Donald+Ross+Rd%2C+Palm+Beach+Gardens%2C+FL+33418",
     photoUrls: [
       "https://images.squarespace-cdn.com/content/v1/65c65d2617f84d530785ebe6/765a03de-06ba-4d7e-8e18-b59a06dffed8/CoolinaryParchedPig_Image_home-01.jpg",
       "https://images.squarespace-cdn.com/content/v1/65c65d2617f84d530785ebe6/51401952-0eb5-4489-afb1-7daacf537ffb/CoolinaryParchedPig_Image_home-02.jpg",
@@ -873,13 +871,13 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Vegetarian Options", "Gluten-Sensitive Options"],
-    lastVerified: "2026-08-06",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "stage-kitchen-and-bar",
     name: "Stage Kitchen & Bar",
     tagline: "Creative small plates blending Indian and global flavors in Palm Beach Gardens.",
-    address: "2000 PGA Blvd, Ste 5506, Palm Beach Gardens, FL 33408",
+    address: "2000 PGA Blvd, Ste 5502, Palm Beach Gardens, FL 33408",
     location: {
       lat: 26.8445485,
       lon: -80.0885587,
@@ -890,13 +888,14 @@ const restaurants: Restaurant[] = [
     description:
       "An award-winning Palm Beach Gardens kitchen led by chef Pushkar Marathe, serving bold, shareable plates that fuse Indian flavors with contemporary global techniques.",
     hours: [
-      "Mon-Thu: 5:00 PM - 10:00 PM",
-      "Fri-Sat: 5:00 PM - 11:00 PM",
-      "Sun: 5:00 PM - 9:00 PM",
+      "Mon-Thu: 11:30 AM - 10:00 PM",
+      "Fri: 11:30 AM - 11:00 PM",
+      "Sat: 11:00 AM - 11:00 PM",
+      "Sun: 11:00 AM - 10:00 PM",
     ],
     phone: "(561) 408-3685",
     website: "https://www.stagekitchenandbar.com/location/stage-pga/",
-    mapUrl: "https://www.google.com/maps/search/?api=1&query=Stage+Kitchen+%26+Bar%2C+2000+PGA+Blvd%2C+Ste+5506%2C+Palm+Beach+Gardens%2C+FL+33408",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=Stage+Kitchen+%26+Bar%2C+2000+PGA+Blvd%2C+Ste+5502%2C+Palm+Beach+Gardens%2C+FL+33408",
     photoUrls: [
       "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/22/ce/09/26/inside-design.jpg?w=1200&h=800&s=1",
       "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/06/3e/0c/garden-root-vegetable.jpg?w=1200&h=800&s=1",
@@ -904,7 +903,8 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Vegetarian Options", "Gluten-Sensitive Options"],
-    lastVerified: "2026-08-06",
+    lastVerified: "2026-12-22",
+    seoSummary: "Indian-inspired small plates from chef Pushkar Marathe on PGA Boulevard.",
   },
   {
     slug: "lucky-shuck",
@@ -971,7 +971,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Gluten-Sensitive Options"],
-    lastVerified: "2026-08-10",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "lewis-steakhouse",
@@ -1058,7 +1058,7 @@ const restaurants: Restaurant[] = [
     hours: [
       "Mon-Thu: 11:00 AM - 9:00 PM",
       "Fri-Sat: 11:00 AM - 9:30 PM",
-      "Sun: Closed",
+      "Sun: 3:00 PM - 9:00 PM",
     ],
     phone: "(561) 730-4340",
     website: "https://www.littlemoirssweetfish.com",
@@ -1070,7 +1070,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Gluten-Sensitive Options"],
-    lastVerified: "2026-08-10",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "kee-grill",
@@ -1087,9 +1087,7 @@ const restaurants: Restaurant[] = [
     description:
       "A Juno Beach institution serving fresh local fish and jumbo prime rib with a classic, no-reservations supper-club atmosphere on US Highway 1. The wood-fired open kitchen and full bar make it a dependable choice for a special seafood dinner.",
     hours: [
-      "Mon-Thu: 5:00 PM - 9:00 PM",
-      "Fri-Sat: 5:00 PM - 9:30 PM",
-      "Sun: 5:00 PM - 9:00 PM",
+      "Mon-Sun: 5:00 PM - 9:00 PM",
     ],
     phone: "(561) 776-1167",
     website: "https://keegrilljunobeach.com",
@@ -1101,7 +1099,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Gluten-Sensitive Options"],
-    lastVerified: "2026-08-10",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "eddie-vs-prime-seafood",
@@ -1123,12 +1121,12 @@ const restaurants: Restaurant[] = [
       "Sun: 4:00 PM - 9:00 PM",
     ],
     phone: "(561) 491-7199",
-    website: "https://www.eddiev.com/locations/all-locations",
+    website: "https://www.eddiev.com/locations/fl/palm-beach-gardens/palm-beach-gardens/8538",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Eddie+V%27s+Prime+Seafood%2C+11330+Legacy+Ave%2C+Palm+Beach+Gardens%2C+FL+33410",
     photoUrls: ["/restaurants/eddie-vs-prime-seafood/eddie-vs-prime-seafood-1.jpg"],
     featured: false,
     dietaryOptions: ["Gluten-Sensitive Options"],
-    lastVerified: "2026-08-10",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "voodoo-bayou",
@@ -1170,8 +1168,8 @@ const restaurants: Restaurant[] = [
     tagline: "Michelin-recognized Indian cuisine and craft cocktails in Palm Beach Gardens.",
     address: "4650 Donald Ross Rd, Ste 100, Palm Beach Gardens, FL 33418",
     location: {
-      lat: 26.8820562,
-      lon: -80.0732654,
+      lat: 26.881618,
+      lon: -80.106843,
     },
     neighborhood: "Palm Beach Gardens",
     priceTier: "$$$",
@@ -1224,7 +1222,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Vegetarian Options", "Gluten-Sensitive Options"],
-    lastVerified: "2026-09-16",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "hokkaido-hibachi-sushi",
@@ -1306,7 +1304,7 @@ const restaurants: Restaurant[] = [
     priceTier: "$$",
     cuisines: ["Southern", "Seafood", "American"],
     description:
-      "A Southern kitchen and bar on US-1 that opened in early 2026, serving shrimp and grits, buttermilk fried chicken, warm Charleston crab dip, and lobster hushpuppies alongside Southern-inspired cocktails. Happy hour runs Tuesday through Friday from 4 to 6 PM, Sunday brunch is served from 11 AM to 3 PM, and The Jupiter Jazz Society brings live music on Sunday evenings.",
+      "A Southern kitchen and bar on US-1 that opened in early 2026, serving shrimp and grits, buttermilk fried chicken, warm Charleston crab dip, and lobster hushpuppies alongside Southern-inspired cocktails. Happy hour runs Tuesday through Saturday from 4 to 6 PM, Sunday brunch is served from 11 AM to 3 PM, and The Jupiter Jazz Society brings live music on Sunday evenings.",
     hours: [
       "Mon: Closed",
       "Tue-Sat: 4:00 PM - 10:00 PM",
@@ -1314,7 +1312,7 @@ const restaurants: Restaurant[] = [
     ],
     phone: "(561) 972-4672",
     website: "https://saltbirdjupiter.com",
-    happyHour: "Tue-Fri 4-6 PM",
+    happyHour: "Tue-Sat 4-6 PM",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=SaltBird+Kitchen+%26+Bar%2C+251+US+Highway+1%2C+Jupiter%2C+FL+33477",
     photoUrls: [
       "https://cdn.prod.website-files.com/6a04b65f38fb15ab120cc1a1/6a3d5e0d8239a8bdae2b9edf_SB%20Dinning%20Interior%20Large-p-1080.jpeg",
@@ -1323,7 +1321,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Vegetarian Options"],
-    lastVerified: "2026-11-20",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "square-grouper-tiki-bar",
@@ -1381,7 +1379,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: ["Vegetarian Options"],
-    lastVerified: "2026-11-20",
+    lastVerified: "2026-12-22",
   },
   {
     slug: "roccos-tacos-palm-beach-gardens",
@@ -1452,7 +1450,7 @@ const restaurants: Restaurant[] = [
     ],
     featured: false,
     dietaryOptions: [],
-    lastVerified: "2026-11-27",
+    lastVerified: "2026-12-22",
     seoTitle: "Latitudes at Jupiter Beach Resort: Hours & Menu",
     seoSummary: "Oceanfront dining at Jupiter Beach Resort. Flat $6 parking.",
   },
