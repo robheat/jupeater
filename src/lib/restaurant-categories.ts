@@ -64,10 +64,10 @@ const categories: RestaurantCategory[] = [
     keyword: "Best Italian Restaurants in Jupiter FL",
     title: "Best Italian Restaurants in Jupiter FL",
     description:
-      "Italian restaurants in Jupiter, FL and Tequesta: Lynora's, Tavolena, Del Pesto, Evo Italian and Arthur & Sons, for pasta, wood-fired pizza and red sauce.",
+      "Italian restaurants in Jupiter, FL and Tequesta: Lynora's, Tavolena, Evo Italian and Arthur & Sons, for pasta, wood-fired pizza and red sauce.",
     seoParagraphs: [
       "The restaurants on this list are built specifically around Italian cooking, ranging from a family restaurant that's been open since 1976 to a 2026 opening from a chef with a New York pedigree - a wider range than \"Italian restaurant\" usually implies.",
-      "[Lynora's](/restaurants/lynoras-italian) has served the area since 1976 and is the closest thing to an institution on this list. [Tavolena](/restaurants/tavolena-ristorante) and [Del Pesto](/restaurants/del-pesto) both lean into handmade pasta and wood-fired cooking. [Evo Italian](/restaurants/evo-italian-tequesta), over in Tequesta, adds Neapolitan-style pizza to the mix. [Arthur & Sons](/restaurants/arthur-and-sons-ny-italian) is the newest addition, bringing a New York red-sauce approach to Jupiter. If fresh, in-house pasta is a requirement for you, check each listing's description directly - not every restaurant on this list makes it that way.",
+      "[Lynora's](/restaurants/lynoras-italian) has served the area since 1976 and is the closest thing to an institution on this list. [Tavolena](/restaurants/tavolena-ristorante) is known for elevated Italian classics and handmade pasta. [Evo Italian](/restaurants/evo-italian-tequesta), over in Tequesta, adds wood-fired, Neapolitan-style pizza to the mix. [Arthur & Sons](/restaurants/arthur-and-sons-ny-italian) is the newest addition, bringing a New York red-sauce approach to Jupiter. If fresh, in-house pasta is a requirement for you, check each listing's description directly - not every restaurant on this list makes it that way.",
       "Weekend dinner reservations are worth making a day or two ahead at the more established spots, particularly Lynora's. Every listing here includes a direct map link so you can compare drive times before picking one.",
     ],
   },

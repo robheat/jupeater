@@ -54,7 +54,7 @@ function restaurantSeoTitle(restaurant: Restaurant): string {
   const candidates = [
     ...(restaurant.menuUrl && restaurant.happyHour ? [`${place}: Hours, Menu & Happy Hour`] : []),
     ...(restaurant.menuUrl ? [`${place}: Hours & Menu`] : []),
-    `${place}: Hours, Phone & Photos`,
+    ...(restaurant.photoUrls.length > 0 ? [`${place}: Hours, Phone & Photos`] : []),
     `${place}: Hours & Phone`,
     `${place}: Hours`,
     place,
@@ -70,7 +70,7 @@ function restaurantSeoDescription(restaurant: Restaurant): string {
     withHours + happyHour,
     withHours,
     lead + happyHour,
-    `${lead} Hours, phone, address and photos.`,
+    `${lead} ${restaurant.photoUrls.length > 0 ? "Hours, phone, address and photos." : "Hours, phone and address."}`,
   ];
   return candidates.find((candidate) => candidate.length <= MAX_DESCRIPTION_LENGTH) ?? lead;
 }
