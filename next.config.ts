@@ -30,6 +30,8 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "squaregrouper.net" },
       { protocol: "https", hostname: "berryfresh.cafe" },
       { protocol: "https", hostname: "upload.opalcollection.com" },
+      { protocol: "https", hostname: "waterwaycafe.com" },
+      { protocol: "https", hostname: "junobeachcafe.com" },
     ],
   },
 };

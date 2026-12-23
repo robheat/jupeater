@@ -238,7 +238,7 @@ export default async function RestaurantDetailPage({
               rel="noreferrer"
               className="mt-4 inline-flex text-sm font-semibold text-teal-900 underline underline-offset-4"
             >
-              See the {restaurant.name} menu
+              See the {restaurant.name.replace(/^The /, "")} menu
             </a>
           )}
 

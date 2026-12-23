@@ -43,7 +43,7 @@ const faqs: FaqItem[] = [
     slug: "italian-food",
     question: "Where can I get good Italian food in Jupiter, FL?",
     answer:
-      "Jupeater lists several restaurants built specifically around Italian cooking, from Lynora's, which has served the area since 1976, to Arthur & Sons, a New York red-sauce transplant, with Evo Italian covering Tequesta. Not every one makes fresh pasta in-house, so it's worth checking each listing's description if that matters to you.",
+      "Jupeater lists several restaurants built specifically around Italian cooking, from Lynora's, which has served the area since 1976, to Arthur & Sons, a New York red-sauce transplant, with Evo Italian covering Tequesta and Nick & Johnny's Osteria covering Juno Beach. Not every one makes fresh pasta in-house, so it's worth checking each listing's description if that matters to you.",
     linkHref: "/categories/best-italian-restaurants-jupiter-fl",
     linkLabel: "Browse Italian restaurants in Jupiter FL",
   },
@@ -59,7 +59,7 @@ const faqs: FaqItem[] = [
     slug: "brunch",
     question: "Where can I find brunch in Jupiter, FL?",
     answer:
-      "Several Jupiter-area restaurants run a real brunch service rather than just opening early. Guanabanas and Jetty's both do Sunday brunch overlooking the Jupiter Inlet, SaltBird serves a Southern-style Sunday brunch, and Rocco's Tacos in Palm Beach Gardens offers a bottomless weekend brunch. For an everyday option, Berry Fresh Cafe serves breakfast and brunch from 7 AM daily.",
+      "Several Jupiter-area restaurants run a real brunch service rather than just opening early. Guanabanas and Jetty's both do Sunday brunch overlooking the Jupiter Inlet, SaltBird serves a Southern-style Sunday brunch, and Rocco's Tacos in Palm Beach Gardens offers a bottomless weekend brunch. For an everyday option, Berry Fresh Cafe in Jupiter and both Juno Beach Cafe and Hurricane Cafe in Juno Beach serve breakfast and brunch from 7 AM daily.",
     linkHref: "/categories/best-brunch-restaurants-jupiter-fl",
     linkLabel: "Browse brunch restaurants in Jupiter FL",
   },
@@ -67,7 +67,7 @@ const faqs: FaqItem[] = [
     slug: "happy-hour",
     question: "Where can I find happy hour specials in Jupiter, FL?",
     answer:
-      "On weekdays, Guanabanas, Lucky Shuck and Dive Bar run happy hour from 3 to 6 PM, and U-Tiki Beach from 4:30 to 6 PM. Daily options include Zunzibar (2 to 5 PM and 8 to 10 PM), Thirsty Turtle in Juno Beach (2 to 6 PM) and The Twisted Tuna (3:30 to 6:30 PM). Times can change with the season, so confirm with the restaurant before you go.",
+      "On weekdays, Guanabanas, Lucky Shuck and Dive Bar run happy hour from 3 to 6 PM, U-Tiki Beach from 4:30 to 6 PM, and Calaveras Cantina from 4 to 7 PM. Daily options include Lynora's (3 to 6 PM), Zunzibar (2 to 5 PM and 8 to 10 PM), Thirsty Turtle in Juno Beach (2 to 6 PM) and The Twisted Tuna (3:30 to 6:30 PM). Times can change with the season, so confirm with the restaurant before you go.",
     linkHref: "/categories/best-happy-hour-restaurants-jupiter-fl",
     linkLabel: "Browse happy hour restaurants in Jupiter FL",
   },
@@ -75,7 +75,7 @@ const faqs: FaqItem[] = [
     slug: "live-music",
     question: "What restaurants in Jupiter, FL have live music?",
     answer:
-      "Several Jupiter restaurants regularly book live entertainment - Guanabanas has an outdoor tiki stage, Square Grouper has live music every day (21 and over), Little Moir's Food Shack runs live music nightly, Nieko's Neighborhood Bar hosts karaoke and comedy nights, SaltBird has jazz on Sunday evenings, and Eddie V's features a lounge trio. Lineups change weekly, so it's worth checking directly if a specific night matters to you.",
+      "Several Jupiter restaurants regularly book live entertainment - Guanabanas has an outdoor tiki stage, Square Grouper has live music every day (21 and over), Tiki 52 in Tequesta books bands under its tiki huts, Little Moir's Food Shack runs live music nightly, Nieko's Neighborhood Bar hosts karaoke and comedy nights, SaltBird has jazz on Sunday evenings, and Eddie V's features a lounge trio. Lineups change weekly, so it's worth checking directly if a specific night matters to you.",
     linkHref: "/categories/live-music-restaurants-jupiter-fl",
     linkLabel: "Browse live music restaurants in Jupiter FL",
   },
@@ -86,6 +86,22 @@ const faqs: FaqItem[] = [
       "Yes - we've confirmed a number of Jupiter-area restaurants that welcome dogs in their outdoor seating, mostly clustered around waterfront and marina settings like U-Tiki Beach, Jetty's, and Dive Bar. Policies can vary by day and how busy the patio is, so it's worth calling ahead if bringing your dog is the main plan.",
     linkHref: "/categories/dog-friendly-restaurants-jupiter-fl",
     linkLabel: "Browse dog-friendly restaurants in Jupiter FL",
+  },
+  {
+    slug: "tiki-bars",
+    question: "Where are the tiki bars in Jupiter, FL?",
+    answer:
+      "The best-known ones are around the Jupiter Inlet: Guanabanas, U-Tiki Beach, and Square Grouper, which is 21 and over. Tiki 52 is on the Intracoastal in Tequesta, and The Waterway Cafe in Palm Beach Gardens has both a tiki bar and a floating bar.",
+    linkHref: "/categories/tiki-bars-jupiter-fl",
+    linkLabel: "Browse tiki bars in Jupiter FL",
+  },
+  {
+    slug: "juno-beach",
+    question: "What restaurants are in Juno Beach, FL?",
+    answer:
+      "Most Juno Beach restaurants are on US Highway 1 near Donald Ross Road. Juno Beach Cafe and Hurricane Cafe serve breakfast and brunch, The Fish House, Ke'e Grill, and Captain Charlie's focus on seafood, AquaSan does sushi, Nick & Johnny's does Italian, and Thirsty Turtle is the casual spot for wings and craft beer.",
+    linkHref: "/categories/juno-beach-restaurants",
+    linkLabel: "Browse restaurants in Juno Beach FL",
   },
   {
     slug: "coverage-area",

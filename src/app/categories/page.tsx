@@ -30,7 +30,7 @@ export default function CategoriesPage() {
           <h1 className="display-title text-4xl text-teal-900 sm:text-5xl">Best Restaurants in Jupiter FL</h1>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-700 sm:text-base">
             Pick what you&apos;re in the mood for. Each list covers Jupiter, Tequesta, Juno Beach, and
-            Palm Beach Gardens, with hours, prices, and photos for every restaurant.
+            Palm Beach Gardens, with hours, prices, and contact details for every restaurant.
           </p>
         </section>
 
