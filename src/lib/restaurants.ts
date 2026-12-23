@@ -944,7 +944,7 @@ const restaurants: Restaurant[] = [
     ],
     phone: "(561) 744-6667",
     website: "https://dunedog.com/jupiter-fl/",
-    happyHour: "Mon-Fri 3-6 PM",
+    happyHour: "Mon-Fri 3-6 PM at the bar",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Dune+Dog+Cafe%2C+775+N+Alt+Highway+A1A%2C+Jupiter%2C+FL+33477",
     photoUrls: [
       "https://dunedog.com/assets/photos/jupiter/jupiter.jpg",

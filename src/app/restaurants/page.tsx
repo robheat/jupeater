@@ -17,7 +17,7 @@ import { SITE_URL } from "@/lib/site";
 export const metadata: Metadata = {
   title: `Jupiter FL Restaurants: ${getRestaurants().length} Local Places to Eat`,
   description:
-    "Find a place to eat near you in Jupiter, Tequesta, Juno Beach or Palm Beach Gardens. Filter by cuisine, neighborhood and price, with hours and photos.",
+    "Find a place to eat near you in Jupiter, Tequesta, Juno Beach or Palm Beach Gardens. Filter by cuisine, neighborhood and price, with hours and directions.",
   alternates: { canonical: `${SITE_URL}/restaurants` },
 };
 
@@ -71,7 +71,7 @@ export default async function RestaurantsPage({ searchParams }: RestaurantsPageP
           <h1 className="display-title text-4xl text-teal-900 sm:text-5xl">Jupiter FL Restaurants</h1>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-700 sm:text-base">
             Every restaurant we list in Jupiter, Tequesta, Juno Beach, and Palm Beach Gardens. Filter
-            by neighborhood, cuisine, and price, then open a listing for hours, photos, and directions.
+            by neighborhood, cuisine, and price, then open a listing for hours, contact details, and directions.
           </p>
 
           <form className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
