@@ -1167,6 +1167,9 @@ const restaurants: Restaurant[] = [
     happyHour: "Daily 3-6 PM at the bars and lounge",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=Ela+Curry+%26+Cocktails%2C+4650+Donald+Ross+Rd%2C+Ste+100%2C+Palm+Beach+Gardens%2C+FL+33418",
     photoUrls: [
+      "/restaurants/ela-curry-and-cocktails/ela-curry-and-cocktails-1.jpg",
+      "/restaurants/ela-curry-and-cocktails/ela-curry-and-cocktails-2.jpg",
+      "/restaurants/ela-curry-and-cocktails/ela-curry-and-cocktails-3.jpg",
       "https://images.getbento.com/accounts/285b30568c659265cd92d7f25f8e26b8/media/images/31351Ella-574.jpg",
       "https://images.getbento.com/accounts/285b30568c659265cd92d7f25f8e26b8/media/images/98433DSC00774.jpg",
       "https://images.getbento.com/accounts/285b30568c659265cd92d7f25f8e26b8/media/images/16666_MG_4929_copy.jpg",
