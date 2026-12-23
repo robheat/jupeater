@@ -1169,7 +1169,7 @@ const restaurants: Restaurant[] = [
     photoUrls: [
       "/restaurants/ela-curry-and-cocktails/ela-curry-and-cocktails-1.jpg",
       "/restaurants/ela-curry-and-cocktails/ela-curry-and-cocktails-2.jpg",
-      "/restaurants/ela-curry-and-cocktails/ela-curry-and-cocktails-3.jpg",
+      "/restaurants/ela-curry-and-cocktails/ela-curry-and-cocktails-4.jpg",
       "https://images.getbento.com/accounts/285b30568c659265cd92d7f25f8e26b8/media/images/31351Ella-574.jpg",
       "https://images.getbento.com/accounts/285b30568c659265cd92d7f25f8e26b8/media/images/98433DSC00774.jpg",
       "https://images.getbento.com/accounts/285b30568c659265cd92d7f25f8e26b8/media/images/16666_MG_4929_copy.jpg",
