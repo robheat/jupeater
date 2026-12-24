@@ -1641,6 +1641,38 @@ const restaurants: Restaurant[] = [
     dietaryOptions: [],
     lastVerified: "2026-12-22",
   },
+  {
+    slug: "stanza-lounge",
+    name: "Stanza Lounge",
+    tagline: "Speakeasy-style cocktail lounge hidden inside Lynora's in Palm Beach Gardens.",
+    address: "5320 Donald Ross Rd, Ste 132, Palm Beach Gardens, FL 33418",
+    location: {
+      lat: 26.8810631,
+      lon: -80.1161702,
+    },
+    neighborhood: "Palm Beach Gardens",
+    priceTier: "$$$",
+    cuisines: ["Cocktails"],
+    description:
+      "An intimate, 25-and-over cocktail lounge at Alton Town Center, with its own door next to Lynora's and a second entrance inside the restaurant. The menu is all drinks: house cocktails, martinis, wine, and a long list of spirits. A DJ starts at 8 PM every night it's open, and Thursdays are vinyl only with half-price martinis. Reservations are encouraged, the dress code is upscale casual (no hats, shorts, or athletic wear), and it doesn't take cash.",
+    hours: [
+      "Sun-Tue: Closed",
+      "Wed-Thu: 6:00 PM - 12:00 AM",
+      "Fri-Sat: 6:00 PM - 1:00 AM",
+    ],
+    phone: "(561) 558-6195",
+    website: "https://www.stanzalounge.com",
+    menuUrl: "https://www.stanzalounge.com/menus/",
+    happyHour: "Wed-Sat 6-8 PM, half-price drinks",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=Stanza+Lounge%2C+5320+Donald+Ross+Rd%2C+Ste+132%2C+Palm+Beach+Gardens%2C+FL+33418",
+    photoUrls: [
+      "/restaurants/stanza-lounge/stanza-lounge-1.jpg",
+      "/restaurants/stanza-lounge/stanza-lounge-2.jpg",
+    ],
+    featured: false,
+    dietaryOptions: [],
+    lastVerified: "2026-12-23",
+  },
 ];
 
 export function getRestaurants(): Restaurant[] {
